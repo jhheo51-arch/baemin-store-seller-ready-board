@@ -4,6 +4,10 @@
 
 [포트폴리오 PDF](SELLER-READY-BOARD-PORTFOLIO.pdf) | [Excel 운영표](SELLER-READY-BOARD-OPERATIONS.xlsx) | [웹 화면 파일](BAEMIN-STORE-OPERATIONS-PORTFOLIO.html)
 
+## 오픈 전 모의 안내
+
+[판매자 오픈 전 점검](preopen.html)에서 가상 사례 세 건을 선택해 미완료 항목만 모의 안내로 기록합니다. 가상 원장과 예시 입력값으로 연습하며, 수정값 저장 및 재검사를 누르면 완료 항목은 다음 안내에서 빠집니다. 이력은 같은 브라우저에 판매자별로 저장됩니다.
+
 ## 30초 안내
 
 - **문제:** 신규 판매자의 입점 준비에서 정보 오류, 장기 대기, 담당자 누락을 놓치기 쉽습니다.
